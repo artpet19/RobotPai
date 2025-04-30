@@ -199,7 +199,7 @@ def build_graph(provider: str = "google"):
             answer = content.strip()
 
         # Gib direkt nur den reinen Antworttext zurück
-        return {"output": answer}
+        return {"messages": answer }
 
    # builder = StateGraph(MessagesState)
     #builder.add_node("retriever", retriever)
